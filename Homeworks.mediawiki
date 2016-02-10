@@ -77,6 +77,7 @@
 (30 точки)
 
 [[https://github.com/iproduct/Introduction-Java-Programming/blob/master/resources/GamificationProblem.jpg]]
+<br>
 ''Fig.1: Gamification Manager use-case диаграма''
 
 
