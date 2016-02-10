@@ -72,3 +72,11 @@
 [http://directions.somemaps.com/bg/%D1%81%D0%BE%D1%84%D0%B8%D1%8F/%D0%B8%D1%85%D1%82%D0%B8%D0%BC%D0%B0%D0%BD.php]
 
 
+
+===Задача 5: Gamification===
+(30 точки)
+
+[[https://github.com/iproduct/Introduction-Java-Programming/blob/master/resources/GamificationProblem.jpg]]
+''Fig.1: Gamification Manager use-case диаграма''
+
+
