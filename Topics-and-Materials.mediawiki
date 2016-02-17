@@ -75,7 +75,7 @@
 
 |-
 |14
-|Създаване и използване на параметризирани типове данни (''Generics''). Взаимозаменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
+|Създаване и използване на параметризирани типове данни (''Generics''). Параметризирани (''generic'') класове и методи. Примери за употреба. ''Diamond(&lt;&gt;)'' оператор. Взаимо-заменяемост на параметризирани типове данни. ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
 | [http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf];<br>TIJ4 - Ch: Holding Your Objects; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
 
 |}
