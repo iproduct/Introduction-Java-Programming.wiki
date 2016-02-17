@@ -26,11 +26,11 @@
 |-
 |4
 |Референции – присвояване на референция, предаване на аргумент на метод по референция и предаване по стойност. Основни методи на класа ''Object''. Mатематически, логически, релационни, побитови и низови оператори. Приоритети.
-|TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html JavaDoc: ''Object'']
+|TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html Javadoc: ''Object'']
 |-
 |5
 |Основни езикови конструкции за управление хода на програмата – оператори ''if-else, while, do-while, for, for each (за масиви и колекции), break, continue, switch'' и др. Mutable и immutable класове. Работа с низове – ''String, StringBuilder''. Форматиран изход: ''String.format() & Formatter.format()'' - синтаксис и основни флагове.
-|TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html#syntax JavaDoc: ''Formatter.format()'' синтаксис]
+|TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html#syntax Javadoc: ''Formatter.format()'' синтаксис]
 
 |-
 |6
