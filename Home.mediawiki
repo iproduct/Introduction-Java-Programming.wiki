@@ -1,5 +1,5 @@
 == Introduction to Programming with Java ==
-'''Trainer: Trayan Iliev'''
+'''Trainer: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1tt0hpD6e3vkwLwvjqD5dAzC0CMdqheC3hdXHEe2Ndlg/edit?usp=sharing Shared document in GoogleDocs].
