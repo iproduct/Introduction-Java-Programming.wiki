@@ -60,15 +60,13 @@
 
 |-
 |11
-|Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''<инстанция>.new'' и ''<инстанция>.this''. Анонимни вътрешни класове. Примери.
+|Статични и нестатични вътрешни класове. ''Closures'' - създаване на обект от вътрешния клас в контекста на обект от външния клас. Достъп до състоянието на обекта от външния клас във вътрешния - изсквания: ''final'' и ''effectively final''). Оператори ''инстанция.new'' и ''инстанция.this''. Анонимни вътрешни класове. Примери.
 |TIJ3 - Ch8: Interfaces & Inner Classes
 
 |-
 |12
-|Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране- selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
-|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; 
-<br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 11.1.2: Quicksort; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java];
-<br>Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
+|Реализация на основни структури от данни на езика Java™: колекции (''Collection'') и списъци (''List''), множества (''Set''), асоциативни списъци (''Map''), хеш-таблици. Основни интерфейси и конкретни класове за реализация. Избор на реализация в зависимост от предназначението. Създаване и използване на параметризирани типове данни (''Generics''). ''Wildcard generics''. Особености при реализацията на параметризирани типове данни в Java™ - ''Type erasure'' срещу ''Reification''.
+| TIJ3 - Ch11: Collections of Objects; <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Programming_In_Java_4_short.pdf]; <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Oracle® Generics Tutorial]
 
 |-
 |13
