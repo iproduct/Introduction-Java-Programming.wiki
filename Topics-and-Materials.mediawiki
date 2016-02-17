@@ -29,7 +29,7 @@
 |TIJ3 - Ch3 : Controlling Program Flow
 |-
 |5
-|Основни езикови конструкции за управление хода на програмата – оператори ''if-else, while, do-while, for, for each (за масиви и колекции), break, continue, switch'' и др. Mutable и immutable класове. Работа с низове – String, StringBuilder. Форматиран изход: ''String.format() & Formatter.format()'' - синтаксис и основни флагове.
+|Основни езикови конструкции за управление хода на програмата – оператори ''if-else, while, do-while, for, for each (за масиви и колекции), break, continue, switch'' и др. Mutable и immutable класове. Работа с низове – ''String, StringBuilder''. Форматиран изход: ''String.format() & Formatter.format()'' - синтаксис и основни флагове.
 |TIJ3 - Ch3 : Controlling Program Flow; <br>[https://docs.oracle.com/javase/7/docs/api/java/util/Formatter.html#syntax Javadoc: Formatter.format() синтаксис]
 
 |-
