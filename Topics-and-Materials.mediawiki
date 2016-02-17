@@ -11,22 +11,22 @@
 |- 
 |1
 |Основни принципи и понятия при обектно-ориентираната разработка на софтуер – абстракция, капсулация, модулност, йерархичност, типизация, конкурентност, продължителност на съществуването. Класове, обекти, интерфейс, имплементация, наследяване и особености при тяхната реализация в езика Java™.  Полиморфизъм.
-|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], TIJ3 - Ch1 : Introduction to Objects
+|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], <br>TIJ3 - Ch1 : Introduction to Objects
 
 |-
 |2
-|Въведение в графичната нотация за обектно-ориентирано моделиране Unified Modelling Language (UML™) – ''Use-case'' и ''Class'' диаграми.  Характеристики на Java™ като съвременен език за обектно-ориентирано, мрежово и Интернет програмиране. Библиотеки приложни класове (Java API). 
-|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], TIJ3 - Ch1 : Introduction to Objects, [https://en.wikipedia.org/wiki/Class_diagram Wikipedia: Диаграма на класове], Фаулър, М., UML. Основи. Софтпрес, 2004
+|Въведение в графичната нотация за обектно-ориентирано моделиране ''Unified Modelling Language (UML™)'' – ''Use-case'' и ''Class'' диаграми.  Характеристики на Java™ като съвременен език за обектно-ориентирано, мрежово и Интернет програмиране. Библиотеки приложни класове (Java API). 
+|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_1_short.pdf Programming_In_Java_1_short.pdf], <br>TIJ3 - Ch1 : Introduction to Objects, <br>[https://en.wikipedia.org/wiki/Class_diagram Wikipedia: Диаграма на класове], <br>Фаулър, М., UML. Основи. Софтпрес, 2004
 
 |-
 |3
 |Вградени типове данни в езика Java™. Променливи и константи. Създаване на нови типове данни – класове, методи и атрибути. Създаване, компилиране и изпълнение на Java™ програма. Използване на интегрирана среда за разработка на софтуер Eclipse. Коментари и стил на документиране.
-|TIJ3 - Ch2 : Everything is an Object, [http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse IDE Tutorial (Lars Vogell)]
+|TIJ3 - Ch2 : Everything is an Object, <br>[http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse IDE Tutorial (Lars Vogell)]
 
 |-
 |4
-|Вътрешни и анонимни класове- синтаксис и приложения. public и private конструктори, скриване на source кода на  приложението
-|TIJ3 - Ch8 : Interfaces & Inner Classes : Inner classes;<br> TIJ3 - Ch5 : Hiding the Implementation
+|Референции – присвояване на референция, предаване на аргумент на метод по референция и предаване по стойност. Основни методи на класа Object. Mатематически, логически, релационни, побитови и низови оператори.
+|TIJ3 - Ch3 : Controlling Program Flow;<br> TIJ3 - Ch5 : Hiding the Implementation
 
 |-
 |5
