@@ -40,8 +40,8 @@
 
 |-
 |7
-|Ламбда изрази. Синтаксис и примери за приложения. Сравнение с анонимни класове.
-|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions]
+|Масиви и работа с тях – инициализация, обхождане, сравняване, запълване, копиране, сортиране, търсене. Многомерни масиви. Програмна реализация на алгоритми използващи масиви. 
+|TIJ3 - Ch4 : Initialization & Cleanup : Array initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays
 
 |-
 |8
