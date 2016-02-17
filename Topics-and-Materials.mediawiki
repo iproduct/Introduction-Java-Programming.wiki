@@ -40,19 +40,18 @@
 
 |-
 |7
-|Масиви и работа с тях – инициализация, обхождане, сравняване, запълване, копиране, сортиране, търсене. Многомерни масиви. Програмна реализация на алгоритми използващи масиви. 
-|TIJ3 - Ch4 : Initialization & Cleanup : Array initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays
+|Масиви и работа с тях – инициализация, обхождане, сравняване, запълване, копиране, сортиране, търсене. Многомерни масиви. Програмна реализация на алгоритми използващи масиви - примери.
+|TIJ3 - Ch4 : Initialization & Cleanup : Array Initialization; <br>TIJ3 - Ch11 : Collections of Objects: Arrays
 
 |-
 |8
-|Функционални интерфейси. Въведение към сродени типове (generics). Стандартни функционални интерфейс и приложенията им. Рефериране на методи. 
-|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; 
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
+|Пакети и спецификатори за достъп – ''public, private, protected'', пакетна видимост. Многократно използване на класовете – наследяване и композиция. Синтаксис и семантика на наследяването в езика Java™. Критерии за избор на наследяване или композиция. Ред на инициализация при наследяване. Комбиниране на наследяване и композиция. Примери.
+|TIJ3 - Ch5 : Hiding the Implementation; <br>TIJ3 - Ch6 : Reusing Classes
 
 |-
 |9
-|Създаване на графичен потребителски интерфейс. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
-|TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
+|Автоматично преобразуване към базовия клас (''Upcasting''). Final данни, методи и класове. Blank finals. ''Overriding''. Разлики между ''Overriding'' и ''Overloading'' - използване на анотации в кода. Полиморфизъм. Абстрактни класове и методи. Примери.
+|TIJ3 - Ch6 : Reusing Classes; <br>TIJ3 - Ch7 : Polymorphism
 
 |-
 |10
