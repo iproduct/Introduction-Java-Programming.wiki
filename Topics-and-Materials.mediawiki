@@ -20,8 +20,8 @@
 
 |-
 |3
-|Побитови операции в Java-  оператори за по битови AND, OR, right shift, left shift, complement exclusive OR . Дефиниция  и основни приложения, алгоритми.
-|TIJ3 - Ch3 : Controlling Program Flow
+|Вградени типове данни в езика Java™. Променливи и константи. Създаване на нови типове данни – класове, методи и атрибути. Създаване, компилиране и изпълнение на Java™ програма. Използване на интегрирана среда за разработка на софтуер Eclipse. Коментари и стил на документиране.
+|TIJ3 - Ch2 : Everything is an Object, [http://www.vogella.com/tutorials/Eclipse/article.html Best Eclipse Tutorial (Lars Vogell)]
 
 |-
 |4
