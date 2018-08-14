@@ -2,7 +2,7 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1ksLreRsqgKPDx97fH9rGMQmI4gbgbl0T2TWORfUbIGA/edit?usp=sharing Shared document in GoogleDocs].
+'''IMPORTANT''': All course participants should submit project proposal, structured according to provided template, by email to the instructor for approval, prior to exam date.
 
 === Main Learning Resources/Textbooks: ===
 # '''TIJ4''': Thinking in Java - 4th edition, Bruce Eckel - [https://archive.org/details/TIJ4CcR1]
